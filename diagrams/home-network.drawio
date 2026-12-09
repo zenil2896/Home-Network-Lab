@@ -1,0 +1,119 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="mBiLV7qo-onBa6H8wWKX">
+    <mxGraphModel dx="1925" dy="911" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" parent="1" style="fontFamily=Helvetica;text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=11;fontColor=#5b6575;fontSize=13;fontColor=#1d2430;" value="&lt;b style=&#39;font-size:20px&#39;&gt;Home Network Lab&lt;/b&gt;&lt;br&gt;UniFi · 4 VLANs · UGREEN NAS" vertex="1">
+          <mxGeometry height="60" width="360" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="fontFamily=Helvetica;ellipse;shape=cloud;whiteSpace=wrap;html=1;fillColor=#f4f6f9;strokeColor=#9aa3b2;fontSize=13;fontStyle=1;" value="Internet / ISP" vertex="1">
+          <mxGeometry height="80" width="170" x="480" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#1d2430;strokeColor=#1d2430;fontColor=#ffffff;fontSize=13;arcSize=12;" value="&lt;b&gt;UniFi Gateway&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;router · firewall · DHCP per VLAN&lt;br&gt;Cloud Gateway max&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="220" x="455" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="j7UqAsOSz9nzwVEr_qMl-4" edge="1" parent="1" source="c6" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;" target="j7UqAsOSz9nzwVEr_qMl-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="j7UqAsOSz9nzwVEr_qMl-5" connectable="0" parent="j7UqAsOSz9nzwVEr_qMl-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="PoE" vertex="1">
+          <mxGeometry relative="1" x="-0.0267" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j7UqAsOSz9nzwVEr_qMl-6" edge="1" parent="1" source="c6" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;" target="c7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="j7UqAsOSz9nzwVEr_qMl-7" connectable="0" parent="j7UqAsOSz9nzwVEr_qMl-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="PoE" vertex="1">
+          <mxGeometry relative="1" x="0.016" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c6" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#1d2430;strokeColor=#1d2430;fontColor=#ffffff;fontSize=13;arcSize=12;" value="&lt;b&gt;UniFi PoE Switch&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;trunk carries all VLANs · USW Pro Max&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="455" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#1d2430;strokeColor=#1d2430;fontColor=#ffffff;fontSize=13;arcSize=12;" value="&lt;b&gt;UniFi Access Points&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;each SSID mapped to a VLAN · U7 Pro&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="760" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" edge="1" parent="1" source="c4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=none;strokeWidth=2;strokeColor=#5b6575;fontSize=11;labelBackgroundColor=#ffffff;" target="c5" value="WAN">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" edge="1" parent="1" source="c5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=none;strokeWidth=2;strokeColor=#5b6575;fontSize=11;labelBackgroundColor=#ffffff;" target="c6" value="trunk (all VLANs)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2563eb;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;arcSize=5;fontSize=12;fontColor=#1d2430;" value="&lt;b style=&#39;color:#2563eb;font-size:14px&#39;&gt;MANAGEMENT&lt;/b&gt;&lt;br&gt;VLAN 1 · 192.168.1.0/24" vertex="1">
+          <mxGeometry height="240" width="240" x="20" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" edge="1" parent="1" source="c6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=none;strokeWidth=2;strokeColor=#5b6575;fontSize=11;labelBackgroundColor=#ffffff;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9aa3b2;fontSize=12;fontColor=#1d2430;arcSize=18;" value="Gateway / UniFi controller" vertex="1">
+          <mxGeometry height="34" width="204" x="38" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9aa3b2;fontSize=12;fontColor=#1d2430;arcSize=18;" value="Switches" vertex="1">
+          <mxGeometry height="34" width="204" x="38" y="484" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9aa3b2;fontSize=12;fontColor=#1d2430;arcSize=18;" value="Access points" vertex="1">
+          <mxGeometry height="34" width="204" x="38" y="528" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#15803d;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;arcSize=5;fontSize=12;fontColor=#1d2430;" value="&lt;b style=&quot;color: rgb(21, 128, 61); font-size: 14px;&quot;&gt;HOME TRUSTED&lt;/b&gt;&lt;br&gt;VLAN 10 · 192.168.10.0/24" vertex="1">
+          <mxGeometry height="240" width="240" x="310" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" edge="1" parent="1" source="c6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=none;strokeWidth=2;strokeColor=#5b6575;fontSize=11;labelBackgroundColor=#ffffff;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9aa3b2;fontSize=12;fontColor=#1d2430;arcSize=18;" value="Laptops &amp;amp; phones" vertex="1">
+          <mxGeometry height="34" width="204" x="328" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9aa3b2;fontSize=12;fontColor=#1d2430;arcSize=18;" value="UGREEN NAS (static IP)" vertex="1">
+          <mxGeometry height="34" width="204" x="328" y="484" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9aa3b2;fontSize=12;fontColor=#1d2430;arcSize=18;" value="Scan-sorter script (runs on NAS)" vertex="1">
+          <mxGeometry height="34" width="204" x="328" y="528" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d97706;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;arcSize=5;fontSize=12;fontColor=#1d2430;" value="&lt;b style=&#39;color:#d97706;font-size:14px&#39;&gt;IoT&lt;/b&gt;&lt;br&gt;VLAN 20 · 192.168.20.0/24" vertex="1">
+          <mxGeometry height="240" width="240" x="600" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" edge="1" parent="1" source="c6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=none;strokeWidth=2;strokeColor=#5b6575;fontSize=11;labelBackgroundColor=#ffffff;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c21" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9aa3b2;fontSize=12;fontColor=#1d2430;arcSize=18;" value="Smart Appliances" vertex="1">
+          <mxGeometry height="34" width="204" x="618" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9aa3b2;fontSize=12;fontColor=#1d2430;arcSize=18;" value="Network printer" vertex="1">
+          <mxGeometry height="34" width="204" x="618" y="484" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9aa3b2;fontSize=12;fontColor=#1d2430;arcSize=18;" value="Security Cameras" vertex="1">
+          <mxGeometry height="34" width="204" x="618" y="572" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9aa3b2;fontSize=12;fontColor=#1d2430;arcSize=18;" value="Smart home devices" vertex="1">
+          <mxGeometry height="34" width="204" x="618" y="528" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#6d28d9;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;arcSize=5;fontSize=12;fontColor=#1d2430;" value="&lt;b style=&quot;color: rgb(109, 40, 217); font-size: 14px;&quot;&gt;GUEST&lt;/b&gt;&lt;br&gt;VLAN 30 · 192.168.30.0/24" vertex="1">
+          <mxGeometry height="240" width="240" x="890" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" edge="1" parent="1" source="c6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=none;strokeWidth=2;strokeColor=#5b6575;fontSize=11;labelBackgroundColor=#ffffff;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c27" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9aa3b2;fontSize=12;fontColor=#1d2430;arcSize=18;" value="Guest Wi-Fi SSID" vertex="1">
+          <mxGeometry height="34" width="204" x="908" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9aa3b2;fontSize=12;fontColor=#1d2430;arcSize=18;" value="Client isolation on" vertex="1">
+          <mxGeometry height="34" width="204" x="908" y="484" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9aa3b2;fontSize=12;fontColor=#1d2430;arcSize=18;" value="Internet only" vertex="1">
+          <mxGeometry height="34" width="204" x="908" y="528" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" edge="1" parent="1" source="c24" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=none;strokeWidth=2;strokeColor=#5b6575;fontSize=11;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;dashed=1;strokeColor=#15803d;fontColor=#15803d;" target="c19" value="SMB">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#f8f9fb;strokeColor=#dfe3ea;align=left;verticalAlign=top;spacingLeft=14;spacingTop=10;arcSize=3;fontColor=#1d2430;" value="&lt;b style=&quot;font-size:14px&quot;&gt;Firewall rules (inter-VLAN)&lt;/b&gt; &lt;table style=&quot;margin-top:6px;border-collapse:collapse;font-size:12px&quot; cellpadding=&quot;4&quot;&gt; &lt;tbody&gt;&lt;tr style=&quot;color: rgb(91, 101, 117);&quot;&gt;&lt;td&gt;&lt;b&gt;#&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Source&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Destination&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Action&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Why&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt; &lt;tr&gt;&lt;td&gt;1&lt;/td&gt;&lt;td&gt;Trusted&lt;/td&gt;&lt;td&gt;Any&lt;/td&gt;&lt;td style=&quot;color: rgb(21, 128, 61);&quot;&gt;&lt;b&gt;Allow&lt;/b&gt;&lt;/td&gt;&lt;td&gt;My own devices can reach everything&lt;/td&gt;&lt;/tr&gt; &lt;tr&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;Printer (IoT)&lt;/td&gt;&lt;td&gt;NAS: SMB / 445&lt;/td&gt;&lt;td style=&quot;color: rgb(21, 128, 61);&quot;&gt;&lt;b&gt;Allow&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Scans land on the NAS for the auto-filing script&lt;/td&gt;&lt;/tr&gt; &lt;tr&gt;&lt;td&gt;3&lt;/td&gt;&lt;td&gt;IoT&lt;/td&gt;&lt;td&gt;Trusted, Management&lt;/td&gt;&lt;td style=&quot;color: rgb(194, 65, 12);&quot;&gt;&lt;b&gt;Block&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Untrusted devices can&#39;t reach my computers or network gear, also client isolated&lt;/td&gt;&lt;/tr&gt; &lt;tr&gt;&lt;td&gt;4&lt;/td&gt;&lt;td&gt;Guest&lt;/td&gt;&lt;td&gt;All local networks&lt;/td&gt;&lt;td style=&quot;color: rgb(194, 65, 12);&quot;&gt;&lt;b&gt;Block&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Guests get internet only&lt;/td&gt;&lt;/tr&gt; &lt;tr&gt;&lt;td&gt;5&lt;/td&gt;&lt;td&gt;Any except Trusted&lt;/td&gt;&lt;td&gt;Management&lt;/td&gt;&lt;td style=&quot;color: rgb(194, 65, 12);&quot;&gt;&lt;b&gt;Block&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Only my devices can manage the network&lt;/td&gt;&lt;/tr&gt; &lt;/tbody&gt;&lt;/table&gt; &lt;span style=&quot;color: rgb(91, 101, 117); font-size: 11px;&quot;&gt;Return traffic (established/related) is allowed so replies get back. Edit to match your real rules.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="210" width="1110" x="20" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="j7UqAsOSz9nzwVEr_qMl-3" parent="1" style="fontFamily=Helvetica;rounded=1;whiteSpace=wrap;html=1;fillColor=#1d2430;strokeColor=#1d2430;fontColor=#ffffff;fontSize=13;arcSize=12;" value="&lt;b&gt;UniFi USL Gateway&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;connects to entry and motion sensor&amp;nbsp;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="140" y="260" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

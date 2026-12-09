@@ -1,0 +1,11 @@
+{
+  "Finance/Bills": ["bill", "utility", "electric", "water", "internet", "phone"],
+  "Finance/Bank": ["bank", "statement", "credit card"],
+  "Finance/Taxes": ["tax", "w2", "w-2", "1099", "irs"],
+  "Medical": ["medical", "doctor", "pharmacy", "prescription", "insurance claim", "eob"],
+  "Insurance": ["insurance", "policy"],
+  "Home": ["lease", "mortgage", "hoa", "warranty"],
+  "Car": ["car", "auto", "dmv", "registration", "vehicle"],
+  "Receipts": ["receipt", "invoice", "order"],
+  "Work": ["offer letter", "paystub", "pay stub", "resume"]
+}

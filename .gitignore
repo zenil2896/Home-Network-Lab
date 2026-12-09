@@ -1,0 +1,25 @@
+# Secrets: never commit these
+.env
+*.key
+*.pem
+secrets*
+credentials*
+
+# UniFi / device backups can contain passwords and Wi-Fi keys
+*.unf
+*.unifi
+backups/
+
+# OS and editor junk
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+
+# draw.io temp files
+*.drawio.bkp
+.$*.drawio*
+
+# Personal notes, keep off GitHub
+Career-Transition-Plan.pdf
