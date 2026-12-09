@@ -14,11 +14,11 @@ My home network, built and run as a hands-on lab while I move from software engi
 |---|---|---|
 | Gateway | UniFi Cloud Gateway Max | Routing, inter-VLAN firewall, DHCP per VLAN |
 | Switch | UniFi USW Pro Max | Managed PoE switching, VLAN trunks |
-| Access points | UniFi U7 Pro × [count] | Wi-Fi, each SSID mapped to a VLAN |
-| Cameras | [model × count] | PoE security cameras (IoT VLAN) |
+| Access points | UniFi U7 Pro × 2 | Wi-Fi, each SSID mapped to a VLAN |
+| Cameras | Unifi Bullet G6 | PoE security cameras (IoT VLAN) |
 | Sensor hub | UniFi SuperLink Gateway (USL), PoE from the switch | Wireless link for the entry and motion sensors |
-| Sensors | [model × count] | Wireless entry and motion sensors |
-| NAS | UGREEN [model] | File shares, backups, camera footage, automation host |
+| Sensors | Unifi all-in-one sensors × 2 | Wireless entry and motion sensors |
+| NAS | UGREEN idx6011 pro | File shares, backups, camera footage, automation host |
 
 ## VLAN plan
 
@@ -57,7 +57,7 @@ Real problems I hit and how I fixed them. This is the part interviewers ask abou
 
 | Problem | Cause | Fix |
 |---|---|---|
-| [e.g. smart device stopped responding after moving it to IoT] | [what you found] | [what you changed] |
+| Casting to the smart TV stopped working after I moved it to the IoT VLAN. | My phone and computer are on the trusted home VLAN, so once the TV moved to the IoT VLAN, the firewall blocked traffic between them. | In UniFi, I enabled mDNS so devices on the trusted VLAN can discover the TV. I also added a firewall rule allowing the trusted VLAN to reach the TV on the casting ports (TCP 8008–8009 and 8443). |
 
 ## Roadmap
 - [ ] CCNA (studying now)
